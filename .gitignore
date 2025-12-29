@@ -1,0 +1,17 @@
+# Compiled class files
+*.class
+bin/
+
+# Temporary files
+*.log
+*.tmp
+
+# Visual Studio Code
+.vscode/
+.history/
+
+# Libraries (Downloaded by script)
+lib/
+
+# Local MongoDB data (if user created any in project - though normally in Program Files)
+data/
